@@ -22,15 +22,23 @@
 
     <body>
         <!-- HEADER SECTION -->
-        <header class="navbar">
-            <img class="logo" src="images/logo.png" width = "150px" alt="Logo">
-        <nav>
-            <ul class="nav_links">
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Contact</a></li>
-            </ul>
-        </nav>
+<header class="navbar">
+
+    <img class="logo" src="images/logo.png" width="150" alt="Logo">
+
+    <nav>
+        <ul class="nav_links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#philosophy">Philosophy</a></li>
+        </ul>
+    </nav>
+
+    <a href="#signup" class="nav-signup">Sign Up</a>
+
+</header>
 
 
         </header>
@@ -38,14 +46,14 @@
         <!-- HERO SECTION -->
 
         <main>
-            <section class="hero">
+            <section class="hero" id="home">
 
                 <br>
                 
                 <h1>Stories Worth the <span class="highlight">Voyage.</span></h1> <br><br>
 
                 <p class="phero">"Sa matag panaw, adunay istoryang angay isaysay."</p><br><br>
-                <a class="cta" href="#"><button><strong>Sign Up</strong></button></a>
+                <a class="cta" href="#signup"><button><strong>Sign Up</strong></button></a>
                  <video id="video-background"  loop autoplay muted playsinline>
                     <source src="vids/bgloop1.mp4" type="video/mp4">
                     <source src="vids/bgloop1.webm" type="video/webm">
@@ -53,7 +61,7 @@
 
             </section>
 
-            <section class="about">
+            <section class="about" id="about">
                 <p class="pabout" style="letter-spacing: 10px;" style="font-family:jetbrains mono, monospace;">
                     About   |    01
                 </p>
@@ -64,7 +72,7 @@
                 </span></h2>
                 <br><br>
                 <p class="pabout">
-                    Voyage Studios is a solo film and creative studio founded by Skyler, 
+                    Voyage Pictures is a solo film and creative studio founded by Skyler, 
                     dedicated to transforming ideas into meaningful visual stories.​‌</p>
                 <br>
                 <p class="pabout">Through filmmaking, editing, and storytelling, each project is crafted as a journey that inspires, connects, and leaves a lasting impression.​</p>
@@ -77,7 +85,7 @@
                 <p class="pabout" style="letter-spacing: 2px;" style="font-family:jetbrains mono, monospace;">Founder · Director · Editor</p>
             </section>
 
-            <section class="services">
+            <section class="services" id="services">
                 <p class="pservices" style="letter-spacing: 10px;" style="font-family:jetbrains mono, monospace;">
                     Services   |    02
                 </p>
@@ -104,35 +112,135 @@
 
             </section>
 
-            <section class="quote-section">
+<section class="video-section" id="projects">
 
-         <p class="section-label">
-             Philosophy | 03
-        </p>
+    <p class="pvideos" style="letter-spacing: 10px;" style="font-family:jetbrains mono, monospace;" style="text-align: left;">
+        Featured Work | 04
+    </p><br>
 
-         <blockquote>
-        “Every journey begins with a single moment worth remembering.
-        Our purpose is to transform that moment into a story that
-        continues long after the screen fades to black.”
-        </blockquote>
+    <h2>Stories We've</h2>
+    <h2>
+        <span class="highlight" style="font-size:80px;">
+            Captured.
+        </span>
+    </h2>
 
-    <p class="quote-author">
-        — Voyage Studios
+    <p class="video-intro">
+        A collection of films, edits, and visual stories from
+        the voyage so far.
     </p>
 
-    <section class="cta-section">
+    <div class="video-grid">
+
+        <div class="video-card large">
+            <video controls >
+                <source src="vids/lanterns.mp4" type="video/mp4">
+            </video>
+
+            <div class="video-info">
+                <span>MOTION GRAPHIC | 2026</span>
+                <h4>HAL JORDAN'S LEGACY</h4>
+                <p>A tribute to the HBO TV series, "Lanterns"</p>
+            </div>
+        </div>
+
+        <div class="video-card">
+            <video controls>
+                <source src="vids/iphone.mp4" type="video/mp4">
+            </video>
+
+            <div class="video-info">
+                <span>MOTION GRAPHIC | 2026</span>
+                <h4>IPHONE COMMERCIAL</h4>
+                <p>A commercial capturing the Iphone 17 and 17 Pro.</p>
+            </div>
+        </div>
+
+        <div class="video-card">
+            <video controls>
+                <source src="vids/sangka_reveal.mp4" type="video/mp4">
+            </video>
+
+            <div class="video-info">
+                <span>MOTION GRAPHIC | 2026</span>
+                <h4>SANGKA REVEAL</h4>
+                <p>A look of the emblems of Sangka 2026, with 211k views.</p>
+            </div>
+        </div>
+
+        <div class="video-card">
+            <video controls>
+                <source src="vids/tinguha_reveal.mp4" type="video/mp4">
+            </video>
+
+            <div class="video-info">
+                <span>MOTION GRAPHIC | 2026</span>
+                <h4>TINGUHA REVEAL</h4>
+                <p>A reveal of TINGUHA 2026's official theme and identity.</p>
+            </div>
+        </div>
+
+        <div class="video-card">
+            <video controls>
+                <source src="vids/vfx.mp4" type="video/mp4">
+            </video>
+
+            <div class="video-info">
+                <span>MOTION GRAPHIC | 2026</span>
+                <h4>ETK 800 SERIES</h4>
+                <p>A VFX test that showcases the visual effects for the ETK 800 Series.</p>
+            </div>
+        </div>
+
+        <div class="video-card">
+            <video controls>
+                <source src="vids/RSPCOBB.mp4" type="video/mp4">
+            </video>
+
+            <div class="video-info">
+                <span>MOTION GRAPHIC | 2026</span>
+                <h4>CAMPUS REELS RSPC 2026</h4>
+                <p>An intro for the RSPC 2026's "Campus Reels".</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+            <section class="quote-section" id="philosophy">
+
+                <p class="pquote" style="letter-spacing: 10px;" style="font-family:jetbrains mono, monospace;">
+                    Philosophy   |    05
+                </p><br><br><br>
+
+                <blockquote>
+                “Every journey begins with a single moment worth remembering.
+                Our purpose is to transform that moment into a story that
+                continues long after the screen fades to black.”
+                </blockquote>
+
+            <p class="quote-author">
+                — Voyage Studios
+            </p>
+
+
+
+</section>
+
+   <section class="cta-section" id="contact">
 
     <div class="cta-container">
 
         <div class="cta-content">
-            <h3>Ready to Tell Your Story?</h3>
+            <h2>Ready to Tell Your Story?</h2>
             <p>
                 Whether it's a film, a passion project, or a vision waiting
                 to be seen, let's begin the journey together.
             </p>
         </div>
 
-        <a href="#contact" class="cta-btn">
+        <a href="#signup" class="cta-btn">
             Start the Voyage
         </a>
 
@@ -140,7 +248,81 @@
 
 </section>
 
+    <!-- SIGN UP SECTION -->
+<section class="signup-section" id="signup">
+
+    <div class="signup-left">
+        <p class="signup-label">Sign Up | 06</p>
+
+        <h2>
+            Ready to set
+            <span class="highlight">sail?</span>
+        </h2>
+
+        <p class="signup-description">
+            Tell us about your story. Sign up to book a project or simply
+            say hello. Every voyage starts with a message.
+        </p>
+
+        <div class="contact-info">
+            <div>
+                <span>EMAIL</span>
+                <p>hello@voyagepictures.com</p>
+            </div>
+
+            <div>
+                <span>FACEBOOK</span>
+                <p>/voyagepictures</p>
+            </div>
+
+            <div>
+                <span>INSTAGRAM</span>
+                <p>@voyagepictures</p>
+            </div>
+
+            <div>
+                <span>BASED IN</span>
+                <p>Butuan City, Philippines</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="signup-right">
+        <form class="voyage-form">
+
+            <label>YOUR NAME</label>
+            <input type="text" placeholder="Juan Dela Cruz">
+
+            <label>EMAIL</label>
+            <input type="email" placeholder="you@email.com">
+
+            <label>I'M INTERESTED IN</label>
+            <select>
+                <option>Filmmaking</option>
+                <option>Video Editing</option>
+                <option>Storytelling</option>
+            </select>
+
+            <label>YOUR STORY</label>
+            <textarea
+                rows="6"
+                placeholder="Tell us about the story you want to tell..."
+            ></textarea>
+
+            <button type="submit" class="signup-btn">
+                Sign Up →
+            </button>
+
+        </form>
+    </div>
+
 </section>
+
+<footer class="footer">
+    <p class="copyright">
+        © 2026 Voyage Pictures. All Rights Reserved.
+    </p>
+</footer>
             
         </main>
     </body>
