@@ -2,8 +2,6 @@
 
 <html lang="en">
 
-
-
     <head>
         <meta charset="UTF-8">
         <title>Landing Page</title>
@@ -24,7 +22,7 @@
         <!-- HEADER SECTION -->
 <header class="navbar">
 
-    <img class="logo" src="images/logo.png" width="150" alt="Logo">
+    <img class="logo" src="images/Logo.png" width="150" alt="Logo">
 
     <nav>
         <ul class="nav_links">
@@ -61,29 +59,62 @@
 
             </section>
 
-            <section class="about" id="about">
-                <p class="pabout" style="letter-spacing: 10px;" style="font-family:jetbrains mono, monospace;">
-                    About   |    01
-                </p>
-                <br>
-                <h2>Every Story Has a</h2>
-                <h2><span class="highlight" style="font-size:80px;">
-                    Purpose.
-                </span></h2>
-                <br><br>
-                <p class="pabout">
-                    Voyage Pictures is a solo film and creative studio founded by Skyler, 
-                    dedicated to transforming ideas into meaningful visual stories.​‌</p>
-                <br>
-                <p class="pabout">Through filmmaking, editing, and storytelling, each project is crafted as a journey that inspires, connects, and leaves a lasting impression.​</p>
-                <br>
-                <p class="pabout">
-                    One director, one lens, one promise; your story is treated with the care of a feature film, whatever the size.​</p>
-                <br><br>
-                <h2><span class="highlight" style="font-size:35px;" style="line-height: 0.5;">Skyler Go</span></h2>
-                <br>
-                <p class="pabout" style="letter-spacing: 2px;" style="font-family:jetbrains mono, monospace;">Founder · Director · Editor</p>
-            </section>
+        <section class="about" id="about">
+        <div class="about-content">
+
+        <p class="pabout" style="letter-spacing:10px;" style="font-family:jetbrains mono, monospace;"> 
+            About | 01
+        </p>
+
+        <br>
+
+        <h2>Every Story Has a</h2>
+        <h2>
+            <span class="highlight" style="font-size:80px;">
+                Purpose.
+            </span>
+        </h2>
+
+        <br><br>
+
+        <p class="pabout">
+            Voyage Pictures is a solo film and creative studio founded by Skyler,
+            dedicated to transforming ideas into meaningful visual stories.
+        </p>
+
+        <br>
+
+        <p class="pabout">
+            Through filmmaking, editing, and storytelling, each project is crafted as a journey that inspires, connects, and leaves a lasting impression.
+        </p>
+
+        <br>
+
+        <p class="pabout">
+            One director, one lens, one promise; your story is treated with the care of a feature film, whatever the size.
+        </p>
+
+        <br><br>
+
+        <h2>
+            <span class="highlight" style="font-size:35px;">
+                Skyler Go
+            </span>
+        </h2>
+
+        <br>
+
+        <p class="pabout" style="letter-spacing:2px;">
+            Founder · Director · Editor
+        </p>
+
+    </div>
+
+    <div class="about-image">
+        <img src="images/PFP.png" alt="Portrait">
+    </div>
+
+</section>
 
             <section class="services" id="services">
                 <p class="pservices" style="letter-spacing: 10px;" style="font-family:jetbrains mono, monospace;">
@@ -91,7 +122,7 @@
                 </p>
                 <br>
                 <h3>Three Chapters, </h3>   
-                <h3><span class="highlight" style="font-size:80px;">
+                <h3><span class="highlight" style="font-size:75px;">
                     One Story.
                 </span></h3>
   
@@ -175,8 +206,8 @@
 
             <div class="video-info">
                 <span>MOTION GRAPHIC | 2026</span>
-                <h4>TINGUHA REVEAL</h4>
-                <p>A reveal of TINGUHA 2026's official theme and identity.</p>
+                <h4>TINGUHA 2026 VOLUME 2 REVEAL</h4>
+                <p>A reveal of TINGUHA 2026 VOLUME 2's official theme and identity.</p>
             </div>
         </div>
 
@@ -187,8 +218,8 @@
 
             <div class="video-info">
                 <span>MOTION GRAPHIC | 2026</span>
-                <h4>ETK 800 SERIES</h4>
-                <p>A VFX test that showcases the visual effects for the ETK 800 Series.</p>
+                <h4>ETK K-SERIES</h4>
+                <p>A VFX test that showcases the visual effects for the ETK K-Series in Japan.</p>
             </div>
         </div>
 
@@ -209,7 +240,7 @@
                 </blockquote>
 
             <p class="quote-author">
-                — Voyage Studios
+                — Skyler Go, Founder & Director
             </p>
 
 
@@ -252,53 +283,35 @@
             say hello. Every voyage starts with a message.
         </p>
 
-        <div class="contact-info">
-            <div>
-                <span>EMAIL</span>
-                <p>hello@voyagepictures.com</p>
-            </div>
 
-            <div>
-                <span>FACEBOOK</span>
-                <p>/voyagepictures</p>
-            </div>
-
-            <div>
-                <span>INSTAGRAM</span>
-                <p>@voyagepictures</p>
-            </div>
-
-            <div>
-                <span>BASED IN</span>
-                <p>Butuan City, Philippines</p>
-            </div>
-        </div>
     </div>
 
     <div class="signup-right">
         <form class="voyage-form">
 
-            <label>YOUR NAME</label>
-            <input type="text" placeholder="Juan Dela Cruz">
+        <label for="name">YOUR NAME</label>
+    <input id="name" type="text" placeholder="Juan Dela Cruz" required>
 
-            <label>EMAIL</label>
-            <input type="email" placeholder="you@email.com">
+            <label for="email">EMAIL</label>
+            <input id="email" type="email" placeholder="you@email.com" required>
 
-            <label>I'M INTERESTED IN</label>
-            <select>
+            <label for="interest">I'M INTERESTED IN</label>
+            <select id="interest" required>
+                <option value="">Select an option</option>
                 <option>Filmmaking</option>
                 <option>Video Editing</option>
                 <option>Storytelling</option>
             </select>
 
-            <label>YOUR STORY</label>
+            <label for="story">YOUR STORY</label>
             <textarea
                 rows="6"
                 placeholder="Tell us about the story you want to tell..."
+                required
             ></textarea>
 
-            <button type="submit" class="signup-btn">
-                Sign Up →
+            <button type="submit" class="signup-btn" style="font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">
+                Sign Up 
             </button>
 
         </form>
