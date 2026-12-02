@@ -1,6 +1,4 @@
-/* =========================
-   RESET & GLOBAL STYLES
-========================= */
+/* STYLES*/
 
 #menu-toggle,
 .menu-btn,
@@ -41,9 +39,6 @@ body {
     background-color: #000000;
 }
 
-/* =========================
-   TYPOGRAPHY
-========================= */
 li,
 a {
     color: #ffffff;
@@ -95,9 +90,7 @@ h4 {
     font-style: italic;
 }
 
-/* =========================
-   PARAGRAPHS
-========================= */
+
 .phero {
     color: #ffffff;
     font-size: 16px;
@@ -152,9 +145,6 @@ h4 {
 }
 
 
-/* =========================
-   HEADER & NAVIGATION
-========================= */
 header {
     display: flex;
     justify-content: space-between;
@@ -254,9 +244,6 @@ nav {
     transform: translateY(-2px);
 }
 
-/* =========================
-   BUTTONS
-========================= */
 button {
     padding: 10px 50px;
     font-weight: 500;
@@ -272,9 +259,6 @@ button:hover {
     background-color: #035706;
 }
 
-/* =========================
-   SECTIONS
-========================= */
 .hero {
     min-height: 100vh;
     padding: 100px 10%;
@@ -728,9 +712,7 @@ p{
 
 
 
-/* =========================
-   VIDEO BACKGROUND
-========================= */
+/* VIDEO BACKGROUND */
 #video-background {
     backdrop-filter:blur(10px);
     position: absolute;
@@ -742,6 +724,8 @@ p{
     z-index: -1;
     opacity: 0.3;
 }
+
+/* MOBILE SUPPORT */
 
 @media (max-width: 768px) {
 
