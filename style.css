@@ -2,8 +2,18 @@
    RESET & GLOBAL STYLES
 ========================= */
 
+#menu-toggle,
+.menu-btn,
+.close-btn,
+.overlay{
+    display:none;
+}
 body {
     animation: fadeUp 0.8s ease;
+}
+
+.mobile-signup{
+    display: none;
 }
 
 @keyframes fadeUp {
@@ -155,10 +165,6 @@ header {
     z-index: 6;
 }
 
-.navbar {
-    background-color: #131313;
-}
-
 .logo {
     height: 150px;
     width: auto;
@@ -181,6 +187,7 @@ header {
     padding: 15px 10%;
     height: 90px;
 }
+
 nav {
     margin-left: auto;
 }
@@ -562,7 +569,6 @@ button:hover {
         "Open Sans", "Helvetica Neue", sans-serif;
 }
 
-/* FORM */
 
 .signup-right {
     background: rgba(0, 0, 0, 0.65);
@@ -748,38 +754,135 @@ p{
         max-width: 100%;
     }
 
+
+
      .hero-highlight {
         font-size: 48px;
     }
+
+    .navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(19,19,19,0.95);
+    backdrop-filter: blur(10px);
+
+    z-index: 9999;
+    }
+
+
+    .menu-toggle{
+        display: block;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 30px;
+        cursor: pointer;
+        z-index: 1002;
+    }
+
+    .menu-btn{
+        display:block;
+        font-size:32px;
+        color:white;
+        cursor:pointer;
+        margin-left:auto;
+        z-index:1002;
+    }
+
+    .mobile-nav{
+        position:fixed;
+        top:0;
+        right:-100%;
+        width:75%;
+        height:100vh;
+
+        background: rgba(19, 19, 19, 0.9);
+        backdrop-filter: blur(10px);
+
+        transition:0.4s ease;
+
+        z-index:1001;
+        padding-top:100px;
+    }
+
+    .mobile-signup{
+    margin-left:40px;
+    margin-top:40px;
+    display:inline-block;
+    padding:12px 28px;
+    background:#04ae01;
+    color:black;
+    border-radius:50px;
+    font-weight:700;
+    }
+
+    #menu-toggle:checked ~ .mobile-nav{
+        right:0;
+    }
+
+    #menu-toggle:checked ~ .menu-btn{
+        display: none;
+    }
+
+    .menu-btn{
+        transition: opacity 1s ease;
+    }
+
+
+    .close-btn{
+        display:block;
+        position:absolute;
+
+        top:20px;
+        left:25px;
+
+        font-size:2rem;
+        color:white;
+        cursor:pointer;
+    }
+
+    .mobile-nav .nav_links{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:40px;
+        padding-left:40px;
+    }
+
+    .mobile-nav .nav_links a{
+        font-size:20px;
+    }
+
+    .overlay{
+        position:fixed;
+        inset:0;
+        background:rgba(0,0,0,.6);
+
+        opacity:0;
+        visibility:hidden;
+        transition:.4s;
+
+        z-index:1000;
+    }
+
+    #menu-toggle:checked ~ .overlay{
+        opacity:1;
+        visibility:visible;
+    }
+
+    .nav-signup{
+        display:none;
+    }
     
-    .navbar {
-        height: auto;
-        padding: 15px;
-        gap: 10px;
-        position: sticky;
-        top: 0;
-        z-index: 1000;
-    }
-
-    .logo {
-        width: 100px;
-        height: auto;
-    }
-
-    .nav_links {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 8px;
-    }
-
-    .nav-signup {
-        margin-left: 0;
-    }
-    /* Hero */
-    .hero {
-        padding: 60px 20px;
-        min-height: auto;
+    .hero{
+        min-height: 100vh;
+        padding: 160px 20px 60px;
     }
 
     h1 {
@@ -787,6 +890,20 @@ p{
         margin-right: 0;
         text-align: center;
     }
+
+    h2{
+        display: flex;
+        text-align: left;
+    }
+
+    h3{
+
+        font-size: 40px;
+        line-height: 1;
+        font-size: 30px;
+        text-align: right;
+    }
+
 
     .cta {
         display: flex;
@@ -800,6 +917,11 @@ p{
     .pabout {
         margin-right: 0;
         text-align: left;
+    }
+
+    .pservices {
+        margin-right: 0;
+        text-align: right;
     }
 
     .about {
@@ -876,6 +998,11 @@ p{
     .signup-right {
         width: 100%;
         padding: 25px;
+    }
+
+    .signup-description {
+        text-align: center;
+        margin-bottom: 30px;
     }
 
     .voyage-form input,

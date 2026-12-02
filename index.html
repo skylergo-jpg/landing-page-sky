@@ -17,29 +17,57 @@
             <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300;1,9..144,500&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     </head>
 
+    <script>
+        const menuBtn = document.querySelector(".menu-toggle");
+        const nav = document.querySelector("nav");
+        const closeBtn = document.querySelector(".close-btn");
 
-    <body>
+        menuBtn.addEventListener("click", () => {
+            nav.classList.add("active");
+        });
+
+        closeBtn.addEventListener("click", () => {
+            nav.classList.remove("active");
+        });
+
+    </script>
+
+
+<body>
         <!-- HEADER SECTION -->
-<header class="navbar">
+    <header class="navbar">
 
-    <img class="logo" src="images/Logo.png" width="150" alt="Logo">
+        <img class="logo" src="images/Logo.png" width="150" alt="Logo">
 
-    <nav>
+        <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="menu-btn">
+        ☰
+    </label>
+
+    <nav class="mobile-nav">
+        <label for="menu-toggle" class="close-btn">✕</label>
+
         <ul class="nav_links">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#services">Services</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#philosophy">Philosophy</a></li>
+
+            <a href="#signup" class="mobile-signup">
+            Sign Up
+        </a>
+
         </ul>
     </nav>
 
     <a href="#signup" class="nav-signup">Sign Up</a>
+    <label for="menu-toggle" class="overlay"></label>
+
+
 
 </header>
-
-
-        </header>
 
         <!-- HERO SECTION -->
 
@@ -77,7 +105,7 @@
 
         <br><br>
 
-        <p class="pabout">
+        <p class="pabout" >
             Voyage Pictures is a solo film and creative studio founded by Skyler,
             dedicated to transforming ideas into meaningful visual stories.
         </p>
@@ -114,9 +142,9 @@
         <img src="images/PFP.png" alt="Portrait">
     </div>
 
-</section>
+    </section>
 
-            <section class="services" id="services">
+            <section class="services" id="services" >
                 <p class="pservices" style="letter-spacing: 10px;" style="font-family:jetbrains mono, monospace;">
                     Services   |    02
                 </p>
@@ -129,49 +157,56 @@
                 <div class="service-container">
                     <div class="service-box">
                         <h4>Filmmaking</h4>
-                        <p class="pservices">From concept to screen, we craft cinematic experiences that captivate and inspire. Our team brings stories to life with a focus on visual storytelling, ensuring every frame resonates with your audience.</p>
+                        <p class="pservices" style="text-align: justify;">
+                            From concept to screen, we craft cinematic experiences that captivate and inspire. Our team brings stories to life with a focus on visual storytelling, ensuring every frame resonates with your audience.
+                        </p>
                     </div>
                     <div class="service-box">
                         <h4>Editing</h4>
-                        <p class="pservices">Our editing process transforms raw footage into compelling narratives. We meticulously refine each cut, enhancing the story's emotional impact and ensuring a seamless flow that keeps viewers engaged.</p>
+                        <p class="pservices" style="text-align: justify;">
+                            Our editing process transforms raw footage into compelling narratives. We meticulously refine each cut, enhancing the story's emotional impact and ensuring a seamless flow that keeps viewers engaged.
+                        </p>
                     </div>
                     <div class="service-box">
                         <h4>Storytelling</h4>
-                        <p class="pservices">We believe in the power of storytelling to connect and inspire. Our approach combines creativity and strategy, crafting narratives that resonate with audiences and leave a lasting impression.</p>
+                        <p class="pservices" style="text-align: justify;">
+                            We believe in the power of storytelling to connect and inspire. Our approach combines creativity and strategy, crafting narratives that resonate with audiences and leave a lasting impression.
+                        </p>
                     </div>
                 </div>
 
             </section>
 
-<section class="video-section" id="projects">
+    <section class="video-section" id="projects">
 
-    <p class="pvideos" style="letter-spacing: 10px;" style="font-family:jetbrains mono, monospace;" style="text-align: left;">
-        Featured Work | 04
-    </p><br>
+        <p class="pvideos" style="letter-spacing: 10px;" style="font-family:jetbrains mono, monospace;" style="text-align: left;">
+            Featured Work | 04
+        </p><br>
 
-    <h2>Stories We've</h2>
-    <h2>
+        <h2>Stories We've</h2>
+        <h2>
         <span class="highlight" style="font-size:80px;">
             Captured.
         </span>
-    </h2>
+        </h2>
 
-    <p class="video-intro">
-        A collection of films, edits, and visual stories from
-        the voyage so far.
-    </p>
+        <p class="video-intro">
+            A collection of films, edits, and visual stories from
+            the voyage so far.
+        </p>
 
-    <div class="video-grid">
+        <div class="video-grid">
 
-        <div class="video-card large">
-            <video controls >
-                <source src="vids/lanterns.mp4" type="video/mp4">
-            </video>
+            <div class="video-card large">
+                <video controls >
+                    <source src="vids/lanterns.mp4" type="video/mp4">
+                </video>
 
-            <div class="video-info">
-                <span>MOTION GRAPHIC | 2026</span>
-                <h4>HAL JORDAN'S LEGACY</h4>
-                <p>A tribute to the HBO TV series, "Lanterns"</p>
+                <div class="video-info">
+                    <span>MOTION GRAPHIC | 2026</span>
+                    <h4>HAL JORDAN'S LEGACY</h4>
+                    <p>A tribute to the HBO TV series, "Lanterns"</p>
+                </div>
             </div>
         </div>
 
@@ -225,7 +260,7 @@
 
     </div>
 
-</section>
+    </section>
 
             <section class="quote-section" id="philosophy">
 
@@ -245,7 +280,7 @@
 
 
 
-</section>
+    </section>
 
    <section class="cta-section" id="contact">
 
@@ -265,65 +300,64 @@
 
     </div>
 
-</section>
+    </section>
 
-    <!-- SIGN UP SECTION -->
-<section class="signup-section" id="signup">
+        <!-- SIGN UP SECTION -->
+    <section class="signup-section" id="signup">
 
-    <div class="signup-left">
-        <p class="signup-label">Sign Up | 06</p>
+        <div class="signup-left">
+            <p class="signup-label">Sign Up | 06</p>
 
-        <h2>
-            Ready to set
-            <span class="highlight">sail?</span>
-        </h2>
+            <h2>
+                Ready to set sail?
+            </h2>
 
-        <p class="signup-description">
-            Tell us about your story. Sign up to book a project or simply
-            say hello. Every voyage starts with a message.
+            <p class="signup-description">
+                Tell us about your story. Sign up to book a project or simply
+                say hello. Every voyage starts with a message.
+            </p>
+
+
+        </div>
+
+        <div class="signup-right">
+            <form class="voyage-form">
+
+            <label for="name">YOUR NAME</label>
+        <input id="name" type="text" placeholder="Juan Dela Cruz" required>
+
+                <label for="email">EMAIL</label>
+                <input id="email" type="email" placeholder="you@email.com" required>
+
+                <label for="interest">I'M INTERESTED IN</label>
+                <select id="interest" required>
+                    <option value="">Select an option</option>
+                    <option>Filmmaking</option>
+                    <option>Video Editing</option>
+                    <option>Storytelling</option>
+                </select>
+
+                <label for="story">YOUR STORY</label>
+                <textarea
+                    rows="6"
+                    placeholder="Tell us about the story you want to tell..."
+                    required
+                 ></textarea>
+
+                <button type="submit" class="signup-btn" style="font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">
+                    Sign Up 
+                </button>
+
+            </form>
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        <p class="copyright">
+            © 2026 Voyage Pictures. All Rights Reserved.
         </p>
-
-
-    </div>
-
-    <div class="signup-right">
-        <form class="voyage-form">
-
-        <label for="name">YOUR NAME</label>
-    <input id="name" type="text" placeholder="Juan Dela Cruz" required>
-
-            <label for="email">EMAIL</label>
-            <input id="email" type="email" placeholder="you@email.com" required>
-
-            <label for="interest">I'M INTERESTED IN</label>
-            <select id="interest" required>
-                <option value="">Select an option</option>
-                <option>Filmmaking</option>
-                <option>Video Editing</option>
-                <option>Storytelling</option>
-            </select>
-
-            <label for="story">YOUR STORY</label>
-            <textarea
-                rows="6"
-                placeholder="Tell us about the story you want to tell..."
-                required
-            ></textarea>
-
-            <button type="submit" class="signup-btn" style="font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">
-                Sign Up 
-            </button>
-
-        </form>
-    </div>
-
-</section>
-
-<footer class="footer">
-    <p class="copyright">
-        © 2026 Voyage Pictures. All Rights Reserved.
-    </p>
-</footer>
+    </footer>
             
         </main>
     </body>

@@ -1,6 +1,8 @@
 const form = document.getElementById("signupForm");
 const message = document.getElementById("formMessage");
 
+
+
 form.addEventListener("submit", function (e) {
     e.preventDefault();
 
